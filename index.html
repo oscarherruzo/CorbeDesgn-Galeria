@@ -57,7 +57,7 @@
   <!-- NAVBAR -->
   <nav id="navbar" role="navigation" aria-label="Navegación principal">
     <a href="#" class="nav-logo" aria-label="Corbe Design inicio">
-      <span class="logo-corb">CORB</span><span class="logo-dsgn">DSGN</span>
+      <img src="img/corbdsgn-logo.png" alt="Corbe Design" style="height:80px;width:auto" />
     </a>
     <ul class="nav-links">
       <li><a href="#servicios">Servicios</a></li>
@@ -106,7 +106,7 @@
     </div>
 
     <div class="hero-content">
-      <p class="hero-tag">Corbe Design® · 2025</p>
+      <p class="hero-tag">Corbe Design® · 2026</p>
       <h1 class="hero-title">
         <span class="hero-line">Pienso.</span>
         <span class="hero-line hero-line--accent-cyan">Creo.</span>
@@ -123,7 +123,7 @@
 
     <div class="hero-scroll" aria-hidden="true">
       <div class="hero-scroll-line"></div>
-      <span>Scroll</span>
+      <span></span>
     </div>
   </section>
 
@@ -257,6 +257,7 @@
             <div class="sobre-glow sobre-glow--cyan"></div>
             <div class="sobre-glow sobre-glow--magenta"></div>
           </div>
+          <img src="img/jesus.jpg" alt="Jesús Corbella García" />
           <div class="sobre-badge">Diseñador Gráfico</div>
         </div>
         <div class="sobre-stats">
@@ -578,17 +579,29 @@
         <form class="contacto-form" id="contactForm" novalidate>
           <div class="form-titulo">Cuéntame tu proyecto</div>
           <div class="form-row">
-            <div class="form-group"><label for="nombre">Nombre *</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" /></div>
-            <div class="form-group"><label for="empresa">Empresa</label><input type="text" id="empresa" name="empresa" placeholder="Tu empresa" autocomplete="organization" /></div>
+            <div class="form-group">
+              <label for="nombre" style="color:#f0eeff;letter-spacing:.2em">Nombre *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" style="background:rgba(255,255,255,.09);border:1px solid rgba(0,245,255,.3);color:#f0eeff" />
+            </div>
+            <div class="form-group">
+              <label for="empresa" style="color:#f0eeff;letter-spacing:.2em">Empresa</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Tu empresa" autocomplete="organization" style="background:rgba(255,255,255,.09);border:1px solid rgba(0,245,255,.3);color:#f0eeff" />
+            </div>
           </div>
           <div class="form-row">
-            <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" /></div>
-            <div class="form-group"><label for="telefono">Teléfono</label><input type="tel" id="telefono" name="telefono" placeholder="677 000 000" autocomplete="tel" /></div>
+            <div class="form-group">
+              <label for="email" style="color:#f0eeff;letter-spacing:.2em">Email *</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" style="background:rgba(255,255,255,.09);border:1px solid rgba(0,245,255,.3);color:#f0eeff" />
+            </div>
+            <div class="form-group">
+              <label for="telefono" style="color:#f0eeff;letter-spacing:.2em">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="677 000 000" autocomplete="tel" style="background:rgba(255,255,255,.09);border:1px solid rgba(0,245,255,.3);color:#f0eeff" />
+            </div>
           </div>
           <div class="form-group">
-            <label for="servicio">¿Qué necesitas?</label>
+            <label for="servicio" style="color:#f0eeff;letter-spacing:.2em">¿Qué necesitas?</label>
             <div class="form-select-wrap">
-              <select id="servicio" name="servicio">
+              <select id="servicio" name="servicio" style="background:rgba(255,255,255,.09);border:1px solid rgba(255,0,128,.35);color:#f0eeff">
                 <option value="" disabled selected>Selecciona un servicio</option>
                 <option>Imagen de Marca / Branding</option>
                 <option>Redes Sociales (pack)</option>
@@ -599,16 +612,25 @@
                 <option>Pack Completo</option>
                 <option>Otro / Colaboración</option>
               </select>
-              <span class="form-select-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 10.5L2.5 5h11z"/></svg></span>
+              <span class="form-select-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 10.5L2.5 5h11z"/></svg>
+              </span>
             </div>
           </div>
-          <div class="form-group"><label for="mensaje">Mensaje *</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu proyecto, tu marca, lo que necesitas... Sin compromiso." required></textarea></div>
+          <div class="form-group">
+            <label for="mensaje" style="color:#f0eeff;letter-spacing:.2em">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu proyecto, tu marca, lo que necesitas... Sin compromiso." required style="background:rgba(255,255,255,.09);border:1px solid rgba(139,0,255,.35);color:#f0eeff"></textarea>
+          </div>
           <button type="submit" class="btn-submit" id="btnSubmit">
             <span class="btn-submit-text">Enviar mensaje</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
           </button>
           <p class="form-legal">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
             Respondo en menos de 24h · Información confidencial
           </p>
         </form>
@@ -621,7 +643,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <div class="footer-logo">
-          <span class="logo-corb">CORB</span><span class="logo-dsgn">DSGN</span>
+           <img src="img/corbdsgn-logo.png" alt="Corbe Design" style="height:200px;width:auto;display:block;margin-left:20" />
         </div>
         <p class="footer-tagline">"Pienso. Creo. Conecto."<br>Mentalidad creativa, acción visual,<br>conexión emocional.</p>
         <a href="https://www.instagram.com/corbedesign/" target="_blank" rel="noopener noreferrer" class="footer-ig">@corbedesign</a>

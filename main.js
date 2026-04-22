@@ -187,89 +187,59 @@ function initFaq() {
 //
 //    La plantilla debe tener como "To email": oscarherruzom@gmail.com
 // ================================================================
-
-const EMAILJS_CONFIG = {
-  SERVICE_ID:  'TU_SERVICE_ID',    // ← reemplaza con tu Service ID
-  TEMPLATE_ID: 'TU_TEMPLATE_ID',   // ← reemplaza con tu Template ID
-  PUBLIC_KEY:  'TU_PUBLIC_KEY',    // ← reemplaza con tu Public Key
-};
-
-function initFormulario() {
-  const form = document.getElementById('contactForm');
-  if (!form) return;
-  form.addEventListener('submit', (e) => { e.preventDefault(); enviarFormulario(); });
-}
-
-async function enviarFormulario() {
-  const nombre  = document.getElementById('nombre');
-  const email   = document.getElementById('email');
-  const mensaje = document.getElementById('mensaje');
-  const btn     = document.getElementById('btnSubmit');
-
-  if (!nombre.value.trim()) {
-    mostrarToast('Por favor, introduce tu nombre.', true);
-    nombre.focus(); return;
-  }
-  if (!email.value.trim() || !validarEmail(email.value)) {
-    mostrarToast('Por favor, introduce un email válido.', true);
-    email.focus(); return;
-  }
-  if (!mensaje.value.trim()) {
-    mostrarToast('Por favor, cuéntame tu proyecto.', true);
-    mensaje.focus(); return;
+  function initFormulario() {
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+    form.addEventListener('submit', (e) => { e.preventDefault(); enviarFormulario(); });
   }
 
-  // Estado enviando
-  const textoOriginal = btn.querySelector('.btn-submit-text').textContent;
-  btn.querySelector('.btn-submit-text').textContent = 'Enviando...';
-  btn.disabled = true;
+  async function enviarFormulario() {
+    const nombre  = document.getElementById('nombre');
+    const email   = document.getElementById('email');
+    const mensaje = document.getElementById('mensaje');
+    const btn     = document.getElementById('btnSubmit');
 
-  // ── Si emailjs está cargado, enviamos de verdad ──────────────
-  if (typeof emailjs !== 'undefined' && EMAILJS_CONFIG.SERVICE_ID !== 'TU_SERVICE_ID') {
-    try {
-      const empresa  = document.getElementById('empresa')?.value  || '';
-      const telefono = document.getElementById('telefono')?.value || '';
-      const servicio = document.getElementById('servicio')?.value || '';
-
-      await emailjs.send(
-        EMAILJS_CONFIG.SERVICE_ID,
-        EMAILJS_CONFIG.TEMPLATE_ID,
-        {
-          from_name:    nombre.value.trim(),
-          from_email:   email.value.trim(),
-          empresa:      empresa,
-          telefono:     telefono,
-          servicio:     servicio,
-          message:      mensaje.value.trim(),
-          to_email:     'oscarherruzom@gmail.com',
-          reply_to:     email.value.trim(),
-        },
-        EMAILJS_CONFIG.PUBLIC_KEY
-      );
-
-      mostrarToast('¡Mensaje enviado! Te respondo pronto.');
-      document.getElementById('contactForm').reset();
-
-    } catch (err) {
-      console.error('EmailJS error:', err);
-      mostrarToast('Error al enviar. Prueba por WhatsApp o email directo.', true);
+    if (!nombre.value.trim()) {
+      mostrarToast('Por favor, introduce tu nombre.', true);
+      nombre.focus(); return;
     }
-  } else {
-    // ── Modo demo (sin EmailJS configurado) ──────────────────────
-    setTimeout(() => {
-      mostrarToast('Mensaje enviado (demo). Configura EmailJS para envío real.');
-      document.getElementById('contactForm').reset();
-    }, 800);
+    if (!email.value.trim() || !validarEmail(email.value)) {
+      mostrarToast('Por favor, introduce un email válido.', true);
+      email.focus(); return;
+    }
+    if (!mensaje.value.trim()) {
+      mostrarToast('Por favor, cuéntame tu proyecto.', true);
+      mensaje.focus(); return;
+    }
+
+    const textoOriginal = btn.querySelector('.btn-submit-text').textContent;
+    btn.querySelector('.btn-submit-text').textContent = 'Enviando...';
+    btn.disabled = true;
+
+    try {
+      const res = await fetch('https://formspree.io/f/mqewyvzq', {
+        method: 'POST',
+        body: new FormData(document.getElementById('contactForm')),
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (res.ok) {
+        mostrarToast('¡Mensaje enviado! Te respondo pronto ✦');
+        document.getElementById('contactForm').reset();
+      } else {
+        mostrarToast('Error al enviar. Escríbeme por WhatsApp o email.', true);
+      }
+    } catch {
+      mostrarToast('Error de conexión. Inténtalo de nuevo.', true);
+    }
+
+    btn.querySelector('.btn-submit-text').textContent = textoOriginal;
+    btn.disabled = false;
   }
 
-  btn.querySelector('.btn-submit-text').textContent = textoOriginal;
-  btn.disabled = false;
-}
-
-function validarEmail(em) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
-}
-
+  function validarEmail(em) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+  }
 
 // ================================================================
 // TOAST GLOBAL

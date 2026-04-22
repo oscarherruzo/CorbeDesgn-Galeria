@@ -4,9 +4,9 @@
    Base: violeta-negro profundo. NO negro plano.
 ================================================================ */
 :root {
-  --ink:#050510; --ink2:#080818; --ink3:#0d0d22;
-  --surface:#0f0f28; --surface2:#141430;
-  --border:#1e1e45; --mid:#3a3a70;
+  --ink:#0d0d25; --ink2:#111130; --ink3:#151540;
+  --surface:#181845; --surface2:#1e1e50;
+ --border:#252550; --mid:#404075;
   --muted:#6060aa; --light:#b0b0d8; --white:#f0eeff;
   --cyan:#00f5ff; --cyan-glow:rgba(0,245,255,.4); --cyan-dim:rgba(0,245,255,.12);
   --magenta:#ff0080; --magenta-glow:rgba(255,0,128,.4); --magenta-dim:rgba(255,0,128,.12);
@@ -275,7 +275,7 @@ section{padding-block:var(--section-pad)}
 
 .hero-content{position:relative;z-index:4;padding:0 var(--gutter);max-width:var(--container);margin-inline:auto;width:100%}
 .hero-tag{font-family:var(--font-cond);font-size:.72rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-bottom:28px;opacity:0;animation:slideUp .8s 2.8s var(--ease-out) forwards}
-.hero-title{font-family:var(--font-display);font-size:clamp(6rem,16vw,17rem);line-height:.85;letter-spacing:.01em;text-transform:uppercase;margin-bottom:40px}
+.hero-title{font-family:var(--font-display);font-size:clamp(4rem, 10vw, 11rem);line-height:.85;letter-spacing:.01em;text-transform:uppercase;margin-bottom:40px}
 .hero-line{display:block;overflow:hidden;opacity:0;transform:translateY(80px);animation:slideUp 1s var(--ease-out) forwards}
 .hero-line:nth-child(1){animation-delay:3s;color:var(--white);text-shadow:2px 0 0 rgba(0,245,255,.15),-2px 0 0 rgba(255,0,128,.15)}
 .hero-line:nth-child(2){animation-delay:3.15s;background:linear-gradient(135deg,var(--cyan),rgba(0,245,255,.7));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 40px rgba(0,245,255,.5))}
@@ -317,8 +317,8 @@ section{padding-block:var(--section-pad)}
 .service-card:nth-child(4):hover{box-shadow:0 20px 60px -10px rgba(0,245,255,.15)}
 .service-card:nth-child(5):hover{box-shadow:0 20px 60px -10px rgba(255,0,128,.15)}
 .service-card:nth-child(6):hover{box-shadow:0 20px 60px -10px rgba(139,0,255,.15)}
-.service-num{font-family:var(--font-display);font-size:3.2rem;color:var(--border);line-height:1;margin-bottom:24px;transition:color var(--med)}
-.service-card:hover .service-num{color:var(--mid)}
+.service-num{font-family:var(--font-display);font-size:3.2rem;color:rgba(255,255,255,.15);line-height:1;margin-bottom:24px;transition:color var(--med)}
+.service-card:hover .service-num{color:rgba(255,255,255,.3)}
 .service-icon{width:36px;height:36px;margin-bottom:18px}
 .service-card:nth-child(1) .service-icon{color:var(--cyan)}.service-card:nth-child(2) .service-icon{color:var(--magenta)}
 .service-card:nth-child(3) .service-icon{color:var(--orange)}.service-card:nth-child(4) .service-icon{color:var(--cyan)}
@@ -485,11 +485,14 @@ section{padding-block:var(--section-pad)}
 
 .testimonio-card{
   background:rgba(13,13,34,.7);
-  border:1px solid rgba(255,255,255,.07);
+  border:1px solid rgba(0,245,255,.18);
+  
   backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
   padding:40px 36px;position:relative;overflow:hidden;
   transition:border-color var(--med),transform var(--med) var(--ease-out),box-shadow var(--med);
 }
+.testimonio-card:nth-child(2){border-color:rgba(255,0,128,.18)}
+.testimonio-card:nth-child(3){border-color:rgba(255,77,0,.18)}
 .testimonio-card::before{
   content:'';position:absolute;top:0;left:0;right:0;height:2px;
   background:linear-gradient(90deg,var(--cyan),var(--magenta));
@@ -585,15 +588,15 @@ section{padding-block:var(--section-pad)}
 .contacto-dato-icon svg{width:18px;height:18px}
 .contacto-dato-label{display:block;font-family:var(--font-cond);font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .contacto-dato-valor{font-size:.88rem;color:var(--white);letter-spacing:.02em}
-.contacto-form-wrap{background:rgba(13,13,34,.7);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);padding:48px;position:relative;overflow:hidden;box-shadow:0 0 60px rgba(0,245,255,.06),0 0 120px rgba(255,0,128,.04),inset 0 1px 0 rgba(255,255,255,.06)}
+.contacto-form-wrap{background:rgba(20,20,60,.85);border:1px solid rgba(0,245,255,.2);backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);padding:48px;position:relative;overflow:hidden;box-shadow:0 0 60px rgba(0,245,255,.06),0 0 120px rgba(255,0,128,.04),inset 0 1px 0 rgba(255,255,255,.06)}
 .contacto-form-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--magenta),var(--orange),var(--violet),var(--cyan));background-size:300% 100%;animation:gradientShift 4s ease infinite}
 .contacto-form{display:flex;flex-direction:column;gap:20px}
 .form-titulo{font-family:var(--font-display);font-size:1.6rem;letter-spacing:.06em;color:var(--white);margin-bottom:4px}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .form-group{display:flex;flex-direction:column;gap:8px}
 .form-group label{font-family:var(--font-cond);font-size:.65rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.form-group input,.form-group textarea{background:rgba(0,0,0,.4);border:1px solid var(--border);color:var(--white);font-family:var(--font-body);font-size:.88rem;padding:14px 18px;outline:none;resize:none;transition:border-color var(--fast),box-shadow var(--fast),background var(--fast)}
-.form-group input::placeholder,.form-group textarea::placeholder{color:var(--mid)}
+.form-group input,.form-group textarea{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--white);font-family:var(--font-body);font-size:.88rem;padding:14px 18px;outline:none;resize:none;transition:border-color var(--fast),box-shadow var(--fast),background var(--fast)}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#8888bb}
 .form-group input:focus,.form-group textarea:focus{border-color:var(--cyan);background:rgba(0,245,255,.04);box-shadow:0 0 0 3px rgba(0,245,255,.08),inset 0 0 20px rgba(0,245,255,.03)}
 .form-group textarea{min-height:130px}
 .form-select-wrap{position:relative}
@@ -674,7 +677,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;back
 ================================================================ */
 .whatsapp-fab{
   position:fixed;bottom:36px;right:36px;z-index:6000;
-  width:58px;height:58px;border-radius:50%;background:#25d366;
+  width:58px;height:58px;border-radius:50%;background:var(--cyan);
   display:flex;align-items:center;justify-content:center;color:#fff;
   box-shadow:0 4px 20px rgba(37,211,102,.45);
   transition:transform var(--med) var(--ease-out),box-shadow var(--med);
