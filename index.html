@@ -3,19 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ====================================================
-       SEO PRIMARIO
-  ==================================================== -->
   <title>Corbe Design® · Jesús Corbella García | Diseñador Gráfico Creativo</title>
   <meta name="description" content="Jesús Corbella García — diseñador gráfico creativo. Branding, redes sociales, fotografía de producto, cartelería y mucho más. Pienso. Creo. Conecto." />
   <meta name="keywords" content="diseñador gráfico, diseño creativo, branding, redes sociales, fotografía producto, cartelería, imagen de marca, Corbe Design, Jesús Corbella" />
   <meta name="author" content="Jesús Corbella García · Corbe Design®" />
   <link rel="canonical" href="https://corbedesign.es/" />
-
-  <!-- ====================================================
-       OPEN GRAPH - REDES SOCIALES
-  ==================================================== -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://corbedesign.es/" />
   <meta property="og:title" content="Corbe Design® · Diseño Creativo" />
@@ -24,10 +16,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Corbe Design® · @corbedesign" />
   <meta name="twitter:description" content="Diseño gráfico creativo. Branding, redes sociales, fotografía y mucho más." />
-
-  <!-- ====================================================
-       SCHEMA.ORG - DATOS ESTRUCTURADOS SEO
-  ==================================================== -->
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/favicon.png" />
+  <meta name="theme-color" content="#050510" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,32 +34,17 @@
     "description": "Diseñador gráfico creativo especializado en branding, imagen corporativa, redes sociales y fotografía de producto."
   }
   </script>
-
-  <!-- ====================================================
-       FUENTES GOOGLE
-  ==================================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet" />
-
-    <!-- FAVICON -->
-  <link rel="icon" type="image/png" href="img/favicon.png" />
-  <link rel="apple-touch-icon" href="img/favicon.png" />
-  <meta name="theme-color" content="#050510" />
-
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ====================================================
-       CURSOR PERSONALIZADO
-  ==================================================== -->
   <div class="cursor" id="cursor"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
-  <!-- ====================================================
-       PANTALLA DE CARGA
-  ==================================================== -->
+  <!-- LOADER -->
   <div id="loader" aria-hidden="true">
     <div class="loader-logo">
       <span class="loader-corb">CORB</span>
@@ -78,9 +54,7 @@
     <div class="loader-bar"><div class="loader-progress"></div></div>
   </div>
 
-  <!-- ====================================================
-       NAVEGACION PRINCIPAL
-  ==================================================== -->
+  <!-- NAVBAR -->
   <nav id="navbar" role="navigation" aria-label="Navegación principal">
     <a href="#" class="nav-logo" aria-label="Corbe Design inicio">
       <span class="logo-corb">CORB</span><span class="logo-dsgn">DSGN</span>
@@ -98,9 +72,7 @@
     </button>
   </nav>
 
-  <!-- ====================================================
-       MENU MOVIL
-  ==================================================== -->
+  <!-- MENU MÓVIL -->
   <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menú móvil">
     <a href="#servicios"  onclick="toggleMenu()">Servicios</a>
     <a href="#sobre"      onclick="toggleMenu()">Sobre mí</a>
@@ -114,15 +86,25 @@
     </div>
   </div>
 
-  <!-- ====================================================
-       HERO - SECCION PRINCIPAL
-  ==================================================== -->
+  <!-- HERO -->
   <section id="hero" aria-label="Presentación">
+    <!-- Partículas flotantes antigravity -->
+    <div class="ag-particles" id="agParticles" aria-hidden="true"></div>
+
     <div class="hero-bg" aria-hidden="true">
       <div class="hero-orb hero-orb--cyan"></div>
       <div class="hero-orb hero-orb--magenta"></div>
       <div class="hero-orb hero-orb--orange"></div>
     </div>
+
+    <!-- Líneas de cuadrícula estilo antigravity -->
+    <div class="hero-grid-lines" aria-hidden="true">
+      <div class="hgl hgl-h"></div>
+      <div class="hgl hgl-h hgl-h2"></div>
+      <div class="hgl hgl-v"></div>
+      <div class="hgl hgl-v hgl-v2"></div>
+    </div>
+
     <div class="hero-content">
       <p class="hero-tag">Corbe Design® · 2025</p>
       <h1 class="hero-title">
@@ -136,70 +118,47 @@
         <a href="#servicios" class="btn-ghost">Ver servicios</a>
       </div>
     </div>
+
+
+
     <div class="hero-scroll" aria-hidden="true">
       <div class="hero-scroll-line"></div>
-      <span></span>
+      <span>Scroll</span>
     </div>
   </section>
 
-  <!-- ====================================================
-       TICKER ANIMADO - SERVICIOS EN MOVIMIENTO
-  ==================================================== -->
+  <!-- TICKER -->
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <!-- PRIMERA COPIA -->
-      <span class="ticker-item">Diseño Gráfico</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Branding</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Imagen de Marca</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Redes Sociales</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Fotografía de Producto</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Cartelería</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Asesoramiento Visual</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Eventos</span>
-      <span class="ticker-sep">◆</span>
-      <!-- SEGUNDA COPIA PARA LOOP CONTINUO -->
-      <span class="ticker-item">Diseño Gráfico</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Branding</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Imagen de Marca</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Redes Sociales</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Fotografía de Producto</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Cartelería</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Asesoramiento Visual</span>
-      <span class="ticker-sep">◆</span>
-      <span class="ticker-item">Eventos</span>
-      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Diseño Gráfico</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Branding</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Imagen de Marca</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Redes Sociales</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Fotografía de Producto</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Cartelería</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Asesoramiento Visual</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Eventos</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Diseño Gráfico</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Branding</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Imagen de Marca</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Redes Sociales</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Fotografía de Producto</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Cartelería</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Asesoramiento Visual</span><span class="ticker-sep">◆</span>
+      <span class="ticker-item">Eventos</span><span class="ticker-sep">◆</span>
     </div>
   </div>
 
-  <!-- ====================================================
-       SECCION SERVICIOS
-  ==================================================== -->
+  <!-- SERVICIOS -->
   <section id="servicios" aria-labelledby="servicios-titulo">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">Lo que hago</span>
-        <h2 class="section-title" id="servicios-titulo">
-          Servicios que<br><em>transforman</em> tu marca
-        </h2>
+        <h2 class="section-title" id="servicios-titulo">Servicios que<br><em>transforman</em> tu marca</h2>
         <p class="section-desc">Trabajo con marcas que quieren destacar, comunicar mejor y vender más.</p>
       </div>
-
       <div class="services-grid">
 
-        <!-- SERVICIO 1 - BRANDING -->
         <article class="service-card reveal">
           <div class="service-num">01</div>
           <div class="service-icon" aria-hidden="true">
@@ -209,50 +168,39 @@
           </div>
           <h3 class="service-name">Imagen de Marca<br>& Branding</h3>
           <p class="service-desc-text">Tu identidad visual desde cero. Logo, paleta, tipografía y guía de estilo. Todo lo que necesitas para que tu marca hable sola.</p>
-          <ul class="service-tags">
-            <li>Logo</li><li>Identidad Visual</li><li>Guía de Marca</li><li>Papelería</li>
-          </ul>
+          <ul class="service-tags"><li>Logo</li><li>Identidad Visual</li><li>Guía de Marca</li><li>Papelería</li></ul>
           <span class="service-price">450 – 1.000 €</span>
         </article>
 
-        <!-- SERVICIO 2 - REDES SOCIALES -->
         <article class="service-card reveal reveal-d1">
           <div class="service-num">02</div>
           <div class="service-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <rect x="2" y="3" width="20" height="14" rx="2"/>
-              <path d="M8 21h8M12 17v4"/>
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
               <circle cx="17" cy="10" r="2"/><path d="M7 10h4"/>
             </svg>
           </div>
           <h3 class="service-name">Redes Sociales<br>& Contenido</h3>
-          <p class="service-desc-text">Estrategia, diseño de publicaciones y gestión de tu presencia digital. Cada post construye marca y genera conexión real con tu audiencia.</p>
-          <ul class="service-tags">
-            <li>Instagram</li><li>LinkedIn</li><li>Estrategia</li><li>Feed Coherente</li>
-          </ul>
+          <p class="service-desc-text">Estrategia, diseño de publicaciones y gestión de tu presencia digital. Cada post construye marca y genera conexión real.</p>
+          <ul class="service-tags"><li>Instagram</li><li>LinkedIn</li><li>Estrategia</li><li>Feed Coherente</li></ul>
           <span class="service-price">450 – 1.000 € / pack</span>
         </article>
 
-        <!-- SERVICIO 3 - FOTOGRAFIA PRODUCTO -->
         <article class="service-card reveal reveal-d2">
           <div class="service-num">03</div>
           <div class="service-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <rect x="3" y="6" width="18" height="14" rx="2"/>
-              <circle cx="12" cy="13" r="4"/>
-              <circle cx="12" cy="13" r="1.5" fill="currentColor"/>
+              <circle cx="12" cy="13" r="4"/><circle cx="12" cy="13" r="1.5" fill="currentColor"/>
               <path d="M8 6V4h8v2"/>
             </svg>
           </div>
           <h3 class="service-name">Fotografía<br>de Producto</h3>
-          <p class="service-desc-text">Edición y montaje profesional para ecommerce y catálogos. Imágenes que venden. Cada foto pensada para destacar lo mejor de tu producto.</p>
-          <ul class="service-tags">
-            <li>Edición</li><li>Montaje</li><li>E-commerce</li><li>Catálogo</li>
-          </ul>
+          <p class="service-desc-text">Edición y montaje profesional para ecommerce y catálogos. Imágenes que venden. Cada foto pensada para destacar lo mejor.</p>
+          <ul class="service-tags"><li>Edición</li><li>Montaje</li><li>E-commerce</li><li>Catálogo</li></ul>
           <span class="service-price">Desde 100 €</span>
         </article>
 
-        <!-- SERVICIO 4 - CARTELES Y PRINT -->
         <article class="service-card reveal reveal-d3">
           <div class="service-num">04</div>
           <div class="service-icon" aria-hidden="true">
@@ -263,13 +211,10 @@
           </div>
           <h3 class="service-name">Cartelería,<br>Flyers & Print</h3>
           <p class="service-desc-text">Diseño para imprimir. Carteles, flyers, invitaciones, dípticos, trípticos y dossieres. Creatividad con propósito y listo para producción.</p>
-          <ul class="service-tags">
-            <li>Cartelería</li><li>Flyers</li><li>Invitaciones</li><li>Dípticos</li>
-          </ul>
+          <ul class="service-tags"><li>Cartelería</li><li>Flyers</li><li>Invitaciones</li><li>Dípticos</li></ul>
           <span class="service-price">Desde 35 €</span>
         </article>
 
-        <!-- SERVICIO 5 - EVENTOS -->
         <article class="service-card reveal reveal-d1">
           <div class="service-num">05</div>
           <div class="service-icon" aria-hidden="true">
@@ -281,26 +226,20 @@
           </div>
           <h3 class="service-name">Imagen Gráfica<br>para Eventos</h3>
           <p class="service-desc-text">Bodas, eventos corporativos, festivales. Toda la imagen gráfica de tu evento: identidad, comunicación e invitaciones a medida.</p>
-          <ul class="service-tags">
-            <li>Bodas</li><li>Corporativo</li><li>Festivales</li><li>Invitaciones</li>
-          </ul>
+          <ul class="service-tags"><li>Bodas</li><li>Corporativo</li><li>Festivales</li><li>Invitaciones</li></ul>
           <span class="service-price">450 – 1.000 €</span>
         </article>
 
-        <!-- SERVICIO 6 - ASESORIAMENTO -->
         <article class="service-card reveal reveal-d2">
           <div class="service-num">06</div>
           <div class="service-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"/>
-              <path d="M12 8v4l3 3"/>
+              <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
             </svg>
           </div>
           <h3 class="service-name">Asesoramiento<br>Visual</h3>
-          <p class="service-desc-text">Orientación sobre colores, estilo, tipografía y comunicación visual de tu negocio. Por horas o por proyecto. Para cuando necesitas una segunda opinión experta.</p>
-          <ul class="service-tags">
-            <li>Consultoría</li><li>Colores</li><li>Tipografía</li><li>Estrategia Visual</li>
-          </ul>
+          <p class="service-desc-text">Orientación sobre colores, estilo, tipografía y comunicación visual. Por horas o por proyecto. Para cuando necesitas una segunda opinión.</p>
+          <ul class="service-tags"><li>Consultoría</li><li>Colores</li><li>Tipografía</li><li>Estrategia Visual</li></ul>
           <span class="service-price">50 € / hora</span>
         </article>
 
@@ -308,18 +247,11 @@
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION SOBRE MI
-  ==================================================== -->
+  <!-- SOBRE MÍ -->
   <section id="sobre" aria-labelledby="sobre-titulo">
     <div class="container sobre-grid">
-
       <div class="sobre-visual reveal">
         <div class="sobre-frame">
-          <!-- ================================================
-               FOTO DE PERFIL - REEMPLAZA ESTA IMAGEN
-               <img src="img/jesus-corbella.jpg" alt="Jesús Corbella García">
-               ================================================ -->
           <div class="sobre-placeholder" aria-hidden="true">
             <div class="sobre-initials">JC</div>
             <div class="sobre-glow sobre-glow--cyan"></div>
@@ -342,21 +274,12 @@
           </div>
         </div>
       </div>
-
       <div class="sobre-content reveal reveal-d1">
         <span class="section-label">Sobre mí</span>
-        <h2 class="section-title" id="sobre-titulo">
-          Hola, soy<br><em>Jesús Corbella García.</em>
-        </h2>
-        <p class="sobre-text">
-          Soy diseñador gráfico creativo. Ayudo a mejorar la imagen de tu negocio con <strong>creatividad, diseño y estrategia.</strong>
-        </p>
-        <p class="sobre-text">
-          Trabajo con marcas que quieren <strong>destacar, comunicar mejor y vender más.</strong> Me adapto a cada tipo de negocio y estilo de cliente, porque no hay dos marcas iguales.
-        </p>
-        <blockquote class="sobre-quote">
-          "Capto las ideas a la primera<br>y acierto a la segunda."
-        </blockquote>
+        <h2 class="section-title" id="sobre-titulo">Hola, soy<br><em>Jesús Corbella García.</em></h2>
+        <p class="sobre-text">Soy diseñador gráfico creativo. Ayudo a mejorar la imagen de tu negocio con <strong>creatividad, diseño y estrategia.</strong></p>
+        <p class="sobre-text">Trabajo con marcas que quieren <strong>destacar, comunicar mejor y vender más.</strong> Me adapto a cada tipo de negocio y estilo de cliente, porque no hay dos marcas iguales.</p>
+        <blockquote class="sobre-quote">"Capto las ideas a la primera<br>y acierto a la segunda."</blockquote>
         <div class="sobre-links">
           <a href="https://www.instagram.com/corbedesign/" target="_blank" rel="noopener noreferrer" class="btn-outline">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -365,97 +288,49 @@
           <a href="#contacto" class="btn-outline">Escribirme</a>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION PROCESO - 6 PASOS DEL PDF
-  ==================================================== -->
+  <!-- PROCESO -->
   <section id="proceso" aria-labelledby="proceso-titulo">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">Metodología</span>
-        <h2 class="section-title" id="proceso-titulo">
-          ¿Cómo vamos<br>a <em>trabajar</em>?
-        </h2>
+        <h2 class="section-title" id="proceso-titulo">¿Cómo vamos<br>a <em>trabajar</em>?</h2>
         <p class="section-desc">Todo comienza con una conversación.</p>
       </div>
-
       <div class="proceso-grid">
-
         <div class="proceso-step reveal">
           <div class="paso-num">01</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Briefing</h3>
           <p class="paso-desc">Te haré unas preguntas clave para entender tu negocio y tus objetivos. Sin esto, no hay buen trabajo.</p>
         </div>
-
         <div class="proceso-step reveal reveal-d1">
           <div class="paso-num">02</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Investigación</h3>
           <p class="paso-desc">Analizo tu sector, competencia y oportunidades visuales para encontrar el mejor camino creativo.</p>
         </div>
-
         <div class="proceso-step reveal reveal-d2">
           <div class="paso-num">03</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Conceptualización</h3>
           <p class="paso-desc">Bocetos e ideas iniciales. Donde la creatividad toma forma antes de pasar a pantalla.</p>
         </div>
-
         <div class="proceso-step reveal reveal-d3">
           <div class="paso-num">04</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <path d="M3 9h18M9 21V9"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Diseño</h3>
           <p class="paso-desc">Desarrollo de propuestas con toda la energía y precisión del proceso creativo. Aquí es donde la magia ocurre.</p>
         </div>
-
         <div class="proceso-step reveal reveal-d1">
           <div class="paso-num">05</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
-              <circle cx="12" cy="12" r="3"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Revisión</h3>
           <p class="paso-desc">Tú eliges, yo ajusto. Rondas de cambios incluidas siempre que tengan sentido para dejar perfecto el trabajo.</p>
         </div>
-
         <div class="proceso-step reveal reveal-d2">
           <div class="paso-num">06</div>
-          <div class="paso-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-              <polyline points="22 4 12 14.01 9 11.01"/>
-            </svg>
-          </div>
           <h3 class="paso-titulo">Entrega</h3>
           <p class="paso-desc">Archivos optimizados y listos para usar. AI, PSD, PDF, PNG... lo que el proyecto necesite, en tus manos.</p>
         </div>
-
       </div>
-
-      <!-- TIMING -->
       <div class="timing-strip reveal">
         <div class="timing-title">Tiempos de entrega estimados</div>
         <div class="timing-items">
@@ -476,361 +351,225 @@
         </div>
         <p class="timing-note">Los tiempos y presupuestos pueden variar según urgencia.</p>
       </div>
-
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION GALERIA / PORTFOLIO
-       =====================================================
-       INSTRUCCIONES PARA AÑADIR TUS IMAGENES:
-       
-       Cada bloque tiene un atributo data-bg="" en el <article>.
-       Para añadir tu foto real, pon la ruta:
-         data-bg="img/nombre-proyecto.jpg"
-       
-       El JS lo coge automáticamente y lo pone de fondo.
-       La imagen SUSTITUYE el gradiente - no tienes que tocar nada más.
-       
-       Para añadir más bloques: copia un <article> entero y pégalo
-       al final de la lista, cambia data-bg, título y categoría.
-       
-       Tamaño recomendado de imágenes: 900x700px, JPG, max 200KB
-  ==================================================== -->
-<section id="galeria" aria-labelledby="galeria-titulo">
+  <!-- GALERÍA / PORTFOLIO — grid uniforme, todas las celdas igual -->
+  <section id="galeria" aria-labelledby="galeria-titulo">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">Portfolio</span>
-        <h2 class="section-title" id="galeria-titulo">
-          Trabajo<br><em>selecto</em>
-        </h2>
-        <p class="section-desc">Pasa el cursor sobre cada proyecto para verlo en detalle.</p>
+        <h2 class="section-title" id="galeria-titulo">Trabajo<br><em>selecto</em></h2>
+        <p class="section-desc">Haz clic en cualquier proyecto para conocer el reto y la solución.</p>
       </div>
     </div>
 
     <div class="gallery-grid">
 
-      <article class="gallery-item gallery-item--large" data-bg="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1000&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1000&auto=format&fit=crop"
+        data-desc="Rebranding completo para una marca de moda local. El reto era modernizar su identidad sin perder la cercanía con su clientela. Resultado: +40% de reconocimiento de marca en 3 meses.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="100" cy="100" r="90" stroke="white" stroke-width="0.5"/>
-          </svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Imagen de Marca</span>
           <h3 class="gallery-item-title">Proyecto 01</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1634942537034-2531766767d1?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1634942537034-2531766767d1?q=80&w=800&auto=format&fit=crop"
+        data-desc="Identidad visual desde cero para una consultoría. Necesitaban transmitir confianza y modernidad a partes iguales. Sistema de marca completo en 12 días.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Branding</span>
           <h3 class="gallery-item-title">Proyecto 02</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop"
+        data-desc="Pack de contenido para redes sociales con estrategia mensual. Feed coherente, plantillas editables y calendario editorial incluido. Crecimiento orgánico del 60% en 2 meses.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Redes Sociales</span>
           <h3 class="gallery-item-title">Proyecto 03</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=800&auto=format&fit=crop"
+        data-desc="Diseño y maquetación de materiales corporativos. Arquitectura visual clara orientada a conversión. Piezas listas para impresión y digital.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
-          <span class="gallery-item-cat">Diseño Web</span>
+          <span class="gallery-item-cat">Diseño Corporativo</span>
           <h3 class="gallery-item-title">Proyecto 04</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item gallery-item--large" data-bg="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000&auto=format&fit=crop"
+        data-desc="Estrategia visual para lanzamiento de producto. Desde el naming visual hasta los assets de campaña en redes, packaging y punto de venta.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Estrategia Visual</span>
           <h3 class="gallery-item-title">Proyecto 05</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1534670007418-fbb7f6cf32c3?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1534670007418-fbb7f6cf32c3?q=80&w=800&auto=format&fit=crop"
+        data-desc="Serie de carteles para festival cultural. Diseño tipográfico puro, impresión offset 2 tintas. Premio local de diseño gráfico 2023.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Cartelería</span>
           <h3 class="gallery-item-title">Proyecto 06</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=800&auto=format&fit=crop"
+        data-desc="Imagen gráfica completa para boda: invitaciones, menú, seating chart y señalética. Estilo elegant con detalles tipográficos únicos.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Eventos</span>
           <h3 class="gallery-item-title">Proyecto 07</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" data-bg="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop">
+      <article class="gallery-item" onclick="abrirModal(this)"
+        data-bg="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop"
+        data-desc="Sesión de fotografía de producto y postproducción completa para catálogo e-commerce. Las imágenes generaron un aumento del 35% en conversiones.">
         <div class="gallery-item-bg"></div>
-        <div class="gallery-item-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Fotografía</span>
           <h3 class="gallery-item-title">Proyecto 08</h3>
         </div>
+        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION PRECIOS
-  ==================================================== -->
+  <!-- TESTIMONIOS -->
+  <section id="testimonios" aria-labelledby="testimonios-titulo">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Clientes</span>
+        <h2 class="section-title" id="testimonios-titulo">Lo que dicen<br><em>de mí</em></h2>
+      </div>
+      <div class="testimonios-grid">
+
+        <blockquote class="testimonio-card reveal">
+          <div class="testimonio-stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonio-texto">"Capta las ideas a la primera y el resultado final supera siempre lo que tenías en la cabeza. Trabajar con Jesús es fluido, rápido y sin sorpresas desagradables."</p>
+          <footer class="testimonio-footer">
+            <div class="testimonio-avatar" aria-hidden="true">AR</div>
+            <div>
+              <strong class="testimonio-nombre">Ana Ruiz</strong>
+              <span class="testimonio-empresa">Floristería Alma</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonio-card reveal reveal-d1">
+          <div class="testimonio-stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonio-texto">"Nos hizo el branding completo desde cero. Ahora nuestra imagen comunica exactamente lo que somos. Clientes nuevos nos preguntan quién nos diseñó."</p>
+          <footer class="testimonio-footer">
+            <div class="testimonio-avatar testimonio-avatar--magenta" aria-hidden="true">ML</div>
+            <div>
+              <strong class="testimonio-nombre">Marcos López</strong>
+              <span class="testimonio-empresa">López & Asociados</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonio-card reveal reveal-d2">
+          <div class="testimonio-stars testimonio-stars--orange" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonio-texto">"Las fotos de producto que nos editó multiplicaron las ventas en Instagram. Profesional, creativo y con muy buen gusto. Repetiremos sin duda."</p>
+          <footer class="testimonio-footer">
+            <div class="testimonio-avatar testimonio-avatar--orange" aria-hidden="true">SC</div>
+            <div>
+              <strong class="testimonio-nombre">Sara Castillo</strong>
+              <span class="testimonio-empresa">Tienda Artesana Bética</span>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECIOS -->
   <section id="precios" aria-labelledby="precios-titulo">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">Tarifas</span>
-        <h2 class="section-title" id="precios-titulo">
-          Precios<br><em>estimados</em>
-        </h2>
+        <h2 class="section-title" id="precios-titulo">Precios<br><em>estimados</em></h2>
         <p class="section-desc">Los precios pueden variar según complejidad, urgencia o volumen.<br>Te daré un presupuesto cerrado antes de empezar.</p>
       </div>
-
       <div class="precios-grid">
-
-        <div class="precio-item reveal">
-          <div class="precio-left">
-            <span class="precio-nombre">Imagen de marca (branding)</span>
-            <span class="precio-detalle">Logo, identidad visual, guía de marca</span>
-          </div>
-          <span class="precio-valor">450 – 1.000 €</span>
-        </div>
-
-        <div class="precio-item reveal reveal-d1">
-          <div class="precio-left">
-            <span class="precio-nombre">Redes sociales (packs)</span>
-            <span class="precio-detalle">Estrategia, diseño y gestión de contenido</span>
-          </div>
-          <span class="precio-valor">450 – 1.000 €</span>
-        </div>
-
-        <div class="precio-item reveal reveal-d2">
-          <div class="precio-left">
-            <span class="precio-nombre">Imagen gráfica para eventos</span>
-            <span class="precio-detalle">Bodas, eventos corporativos, festivales</span>
-          </div>
-          <span class="precio-valor">450 – 1.000 €</span>
-        </div>
-
-        <div class="precio-item reveal">
-          <div class="precio-left">
-            <span class="precio-nombre">Fotoproducto (edición y montaje)</span>
-            <span class="precio-detalle">Tratamiento profesional de imágenes</span>
-          </div>
-          <span class="precio-valor">100 €</span>
-        </div>
-
-        <div class="precio-item reveal reveal-d1">
-          <div class="precio-left">
-            <span class="precio-nombre">Cartelería · flyers</span>
-            <span class="precio-detalle">Diseño impreso listo para producción</span>
-          </div>
-          <span class="precio-valor">100 €</span>
-        </div>
-
-        <div class="precio-item reveal reveal-d2">
-          <div class="precio-left">
-            <span class="precio-nombre">Invitaciones (boda / evento)</span>
-            <span class="precio-detalle">Diseño personalizado a tu estilo</span>
-          </div>
-          <span class="precio-valor">80 €</span>
-        </div>
-
-        <div class="precio-item reveal">
-          <div class="precio-left">
-            <span class="precio-nombre">Dípticos · Trípticos · Dossieres</span>
-            <span class="precio-detalle">Piezas editoriales de comunicación</span>
-          </div>
-          <span class="precio-valor">35 € / ud.</span>
-        </div>
-
-        <div class="precio-item reveal reveal-d1">
-          <div class="precio-left">
-            <span class="precio-nombre">Asesoramiento visual</span>
-            <span class="precio-detalle">Consultoría de imagen y estrategia visual</span>
-          </div>
-          <span class="precio-valor">50 € / hora</span>
-        </div>
-
-        <div class="precio-item precio-item--destacado reveal">
-          <div class="precio-left">
-            <span class="precio-nombre">Colaboraciones con marcas</span>
-            <span class="precio-detalle">Proyectos a medida y colaboraciones estratégicas</span>
-          </div>
-          <span class="precio-valor precio-valor--cta">Consultar</span>
-        </div>
-
+        <div class="precio-item reveal"><div class="precio-left"><span class="precio-nombre">Imagen de marca (branding)</span><span class="precio-detalle">Logo, identidad visual, guía de marca</span></div><span class="precio-valor">450 – 1.000 €</span></div>
+        <div class="precio-item reveal reveal-d1"><div class="precio-left"><span class="precio-nombre">Redes sociales (packs)</span><span class="precio-detalle">Estrategia, diseño y gestión de contenido</span></div><span class="precio-valor">450 – 1.000 €</span></div>
+        <div class="precio-item reveal reveal-d2"><div class="precio-left"><span class="precio-nombre">Imagen gráfica para eventos</span><span class="precio-detalle">Bodas, eventos corporativos, festivales</span></div><span class="precio-valor">450 – 1.000 €</span></div>
+        <div class="precio-item reveal"><div class="precio-left"><span class="precio-nombre">Fotoproducto (edición y montaje)</span><span class="precio-detalle">Tratamiento profesional de imágenes</span></div><span class="precio-valor">100 €</span></div>
+        <div class="precio-item reveal reveal-d1"><div class="precio-left"><span class="precio-nombre">Cartelería · flyers</span><span class="precio-detalle">Diseño impreso listo para producción</span></div><span class="precio-valor">100 €</span></div>
+        <div class="precio-item reveal reveal-d2"><div class="precio-left"><span class="precio-nombre">Invitaciones (boda / evento)</span><span class="precio-detalle">Diseño personalizado a tu estilo</span></div><span class="precio-valor">80 €</span></div>
+        <div class="precio-item reveal"><div class="precio-left"><span class="precio-nombre">Dípticos · Trípticos · Dossieres</span><span class="precio-detalle">Piezas editoriales de comunicación</span></div><span class="precio-valor">35 € / ud.</span></div>
+        <div class="precio-item reveal reveal-d1"><div class="precio-left"><span class="precio-nombre">Asesoramiento visual</span><span class="precio-detalle">Consultoría de imagen y estrategia visual</span></div><span class="precio-valor">50 € / hora</span></div>
+        <div class="precio-item precio-item--destacado reveal"><div class="precio-left"><span class="precio-nombre">Colaboraciones con marcas</span><span class="precio-detalle">Proyectos a medida y colaboraciones estratégicas</span></div><span class="precio-valor precio-valor--cta">Consultar</span></div>
       </div>
-
       <p class="precios-nota reveal">Presupuesto cerrado antes de empezar · Sin sorpresas · Archivos editables incluidos si el proyecto lo requiere</p>
-
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION FAQ - DUDAS FRECUENTES
-  ==================================================== -->
+  <!-- FAQ -->
   <section id="faq" aria-labelledby="faq-titulo">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">Dudas frecuentes</span>
-        <h2 class="section-title" id="faq-titulo">
-          Preguntas<br><em>frecuentes</em>
-        </h2>
+        <h2 class="section-title" id="faq-titulo">Preguntas<br><em>frecuentes</em></h2>
       </div>
-
       <div class="faq-list">
-
-        <details class="faq-item reveal">
-          <summary class="faq-pregunta">
-            ¿Qué necesito para empezar?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Tener claro el objetivo por el que vamos a trabajar y ejemplos de lo que te gusta: imágenes, fotos, videos, marcas que admiras. Con eso es suficiente para arrancar.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal reveal-d1">
-          <summary class="faq-pregunta">
-            ¿Puedo pedir cambios?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>¡Por supuesto! Podemos incluir algunas rondas de cambios siempre y cuando tengan sentido para poder dejar perfecto el trabajo. El objetivo es que quedes contento.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal reveal-d2">
-          <summary class="faq-pregunta">
-            ¿Entregas los archivos editables?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Sí, si el proyecto lo requiere. Pueden ser AI, PSD, PDF, PNG, etc. Siempre te entrego lo que necesitas para que puedas usar los diseños sin depender de nadie.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal">
-          <summary class="faq-pregunta">
-            ¿Puedes trabajar con urgencia?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Siempre y cuando se pueda. Se trabajará con suplemento económico razonable si hubiera que trabajar fuera de horario o de manera express. La urgencia tiene precio, pero no hay problema.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal reveal-d1">
-          <summary class="faq-pregunta">
-            ¿Diseñas para cualquier sector?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Sí. Me adapto a cada tipo de negocio y estilo de cliente. Ya sea hostelería, moda, tecnología, eventos o cualquier otro sector, el diseño se ajusta a tu identidad.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal reveal-d2">
-          <summary class="faq-pregunta">
-            ¿También asesoras en imagen?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Sí, puedo orientarte sobre colores, estilo, tipografía y cómo comunicar visualmente. Si no sabes por dónde empezar, el asesoramiento es el primer paso.</p>
-          </div>
-        </details>
-
-        <details class="faq-item reveal">
-          <summary class="faq-pregunta">
-            ¿Cuándo empezamos?
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="faq-respuesta">
-            <p>Una vez esté claro el proyecto y todos los puntos acordados, agendaré el trabajo y daré los tiempos para que puedas planificarte. Todo con una agenda clara desde el inicio.</p>
-          </div>
-        </details>
-
+        <details class="faq-item reveal"><summary class="faq-pregunta">¿Qué necesito para empezar?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>Tener claro el objetivo por el que vamos a trabajar y ejemplos de lo que te gusta: imágenes, fotos, videos, marcas que admiras. Con eso es suficiente para arrancar.</p></div></details>
+        <details class="faq-item reveal reveal-d1"><summary class="faq-pregunta">¿Puedo pedir cambios?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>¡Por supuesto! Podemos incluir algunas rondas de cambios siempre y cuando tengan sentido para poder dejar perfecto el trabajo. El objetivo es que quedes contento.</p></div></details>
+        <details class="faq-item reveal reveal-d2"><summary class="faq-pregunta">¿Entregas los archivos editables?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>Sí, si el proyecto lo requiere. Pueden ser AI, PSD, PDF, PNG, etc. Siempre te entrego lo que necesitas para que puedas usar los diseños sin depender de nadie.</p></div></details>
+        <details class="faq-item reveal"><summary class="faq-pregunta">¿Puedes trabajar con urgencia?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>Siempre y cuando se pueda. Se trabajará con suplemento económico razonable si hubiera que trabajar fuera de horario o de manera express.</p></div></details>
+        <details class="faq-item reveal reveal-d1"><summary class="faq-pregunta">¿Diseñas para cualquier sector?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>Sí. Me adapto a cada tipo de negocio y estilo de cliente. Ya sea hostelería, moda, tecnología, eventos o cualquier otro sector, el diseño se ajusta a tu identidad.</p></div></details>
+        <details class="faq-item reveal reveal-d2"><summary class="faq-pregunta">¿Cuándo empezamos?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-respuesta"><p>Una vez esté claro el proyecto y todos los puntos acordados, agendaré el trabajo y daré los tiempos para que puedas planificarte. Todo con una agenda clara desde el inicio.</p></div></details>
       </div>
     </div>
   </section>
 
-  <!-- ====================================================
-       SECCION CONTACTO
-  ==================================================== -->
+  <!-- CONTACTO -->
   <section id="contacto" aria-labelledby="contacto-titulo">
     <div class="contacto-hero" aria-hidden="true">
       <div class="contacto-orb contacto-orb--cyan"></div>
       <div class="contacto-orb contacto-orb--magenta"></div>
     </div>
     <div class="container contacto-grid">
-
       <div class="contacto-info reveal">
         <span class="section-label">Hablemos</span>
-        <h2 class="section-title" id="contacto-titulo">
-          ¿Listo para<br>crear algo<br><em>memorable?</em>
-        </h2>
+        <h2 class="section-title contacto-titulo" id="contacto-titulo">¿Listo para<br>crear algo<br><em>memorable?</em></h2>
         <p class="contacto-desc">Cuéntame tu proyecto.<br>Capto las ideas a la primera.</p>
-
         <div class="contacto-datos">
           <a href="tel:+34677549161" class="contacto-dato">
-            <div class="contacto-dato-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.57 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.27 6.27l.82-.82a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.92 16.92z"/></svg>
-            </div>
-            <div>
-              <span class="contacto-dato-label">Teléfono</span>
-              <span class="contacto-dato-valor">677 549 161</span>
-            </div>
+            <div class="contacto-dato-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.57 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.27 6.27l.82-.82a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.92 16.92z"/></svg></div>
+            <div><span class="contacto-dato-label">Teléfono</span><span class="contacto-dato-valor">677 549 161</span></div>
           </a>
-
           <a href="mailto:jesuscorbellagarcia@gmail.com" class="contacto-dato">
-            <div class="contacto-dato-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div>
-              <span class="contacto-dato-label">Email</span>
-              <span class="contacto-dato-valor">jesuscorbellagarcia@gmail.com</span>
-            </div>
+            <div class="contacto-dato-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><span class="contacto-dato-label">Email</span><span class="contacto-dato-valor">jesuscorbellagarcia@gmail.com</span></div>
           </a>
-
           <a href="https://www.instagram.com/corbedesign/" target="_blank" rel="noopener noreferrer" class="contacto-dato">
-            <div class="contacto-dato-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </div>
-            <div>
-              <span class="contacto-dato-label">Instagram</span>
-              <span class="contacto-dato-valor">@corbedesign</span>
-            </div>
+            <div class="contacto-dato-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+            <div><span class="contacto-dato-label">Instagram</span><span class="contacto-dato-valor">@corbedesign</span></div>
           </a>
         </div>
       </div>
@@ -839,24 +578,12 @@
         <form class="contacto-form" id="contactForm" novalidate>
           <div class="form-titulo">Cuéntame tu proyecto</div>
           <div class="form-row">
-            <div class="form-group">
-              <label for="nombre">Nombre *</label>
-              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="empresa">Empresa</label>
-              <input type="text" id="empresa" name="empresa" placeholder="Tu empresa" autocomplete="organization" />
-            </div>
+            <div class="form-group"><label for="nombre">Nombre *</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" /></div>
+            <div class="form-group"><label for="empresa">Empresa</label><input type="text" id="empresa" name="empresa" placeholder="Tu empresa" autocomplete="organization" /></div>
           </div>
           <div class="form-row">
-            <div class="form-group">
-              <label for="email">Email *</label>
-              <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" />
-            </div>
-            <div class="form-group">
-              <label for="telefono">Teléfono</label>
-              <input type="tel" id="telefono" name="telefono" placeholder="677 000 000" autocomplete="tel" />
-            </div>
+            <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" /></div>
+            <div class="form-group"><label for="telefono">Teléfono</label><input type="tel" id="telefono" name="telefono" placeholder="677 000 000" autocomplete="tel" /></div>
           </div>
           <div class="form-group">
             <label for="servicio">¿Qué necesitas?</label>
@@ -872,32 +599,24 @@
                 <option>Pack Completo</option>
                 <option>Otro / Colaboración</option>
               </select>
-              <span class="form-select-arrow" aria-hidden="true">
-                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 10.5L2.5 5h11z"/></svg>
-              </span>
+              <span class="form-select-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 10.5L2.5 5h11z"/></svg></span>
             </div>
           </div>
-          <div class="form-group">
-            <label for="mensaje">Mensaje *</label>
-            <textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu proyecto, tu marca, lo que necesitas... Sin compromiso." required></textarea>
-          </div>
+          <div class="form-group"><label for="mensaje">Mensaje *</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu proyecto, tu marca, lo que necesitas... Sin compromiso." required></textarea></div>
           <button type="submit" class="btn-submit" id="btnSubmit">
             <span class="btn-submit-text">Enviar mensaje</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
           </button>
           <p class="form-legal">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Respondo en menos de 24h &middot; Información confidencial
+            Respondo en menos de 24h · Información confidencial
           </p>
         </form>
       </div>
-
     </div>
   </section>
 
-  <!-- ====================================================
-       FOOTER
-  ==================================================== -->
+  <!-- FOOTER -->
   <footer>
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -907,7 +626,6 @@
         <p class="footer-tagline">"Pienso. Creo. Conecto."<br>Mentalidad creativa, acción visual,<br>conexión emocional.</p>
         <a href="https://www.instagram.com/corbedesign/" target="_blank" rel="noopener noreferrer" class="footer-ig">@corbedesign</a>
       </div>
-
       <div class="footer-links-col">
         <h3 class="footer-col-title">Servicios</h3>
         <ul>
@@ -919,7 +637,6 @@
           <li><a href="#servicios">Asesoramiento Visual</a></li>
         </ul>
       </div>
-
       <div class="footer-links-col">
         <h3 class="footer-col-title">Navegar</h3>
         <ul>
@@ -931,7 +648,6 @@
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </div>
-
       <div class="footer-links-col">
         <h3 class="footer-col-title">Contacto</h3>
         <ul>
@@ -941,40 +657,61 @@
         </ul>
       </div>
     </div>
-
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <span>© 2025 Jesús Corbella García · Corbe Design®. Todos los derechos reservados.</span>
-        <span>Diseñado con creatividad.</span>
+        <div class="footer-legal-links">
+          <a href="aviso-legal.html">Aviso Legal</a>
+          <a href="politica-privacidad.html">Privacidad</a>
+          <a href="politica-cookies.html">Cookies</a>
+        </div>
+        <span class="footer-dev">Desarrollada y creada por <a href="https://oscarherruzo.github.io" target="_blank" rel="noopener noreferrer">Oscar Herruzo</a></span>
       </div>
     </div>
   </footer>
 
-  <!-- ====================================================
-       TOAST - NOTIFICACION DE FORMULARIO
-  ==================================================== -->
-  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
-  <!-- ====================================================
-     MODAL PORTFOLIO
-    ==================================================== -->
-    <div class="portfolio-modal" id="portfolioModal" role="dialog" aria-modal="true" aria-label="Detalle de proyecto" hidden>
-      <div class="portfolio-modal-backdrop" onclick="cerrarModal()"></div>
-      <div class="portfolio-modal-inner">
-        <button class="portfolio-modal-close" onclick="cerrarModal()" aria-label="Cerrar">✕</button>
-        <div class="portfolio-modal-img-wrap">
-          <div class="portfolio-modal-img" id="modalImg"></div>
-        </div>
-        <div class="portfolio-modal-info">
-          <span class="portfolio-modal-cat" id="modalCat"></span>
-          <h3 class="portfolio-modal-title" id="modalTitle"></h3>
-          <p class="portfolio-modal-desc" id="modalDesc"></p>
-          <a href="#contacto" class="btn-primary" onclick="cerrarModal()" style="margin-top:8px">
-            Proyecto similar →
-          </a>
-        </div>
+  <!-- MODAL PORTFOLIO -->
+  <div class="portfolio-modal" id="portfolioModal" role="dialog" aria-modal="true" aria-label="Detalle de proyecto" hidden>
+    <div class="portfolio-modal-backdrop" onclick="cerrarModal()"></div>
+    <div class="portfolio-modal-inner">
+      <button class="portfolio-modal-close" onclick="cerrarModal()" aria-label="Cerrar">✕</button>
+      <div class="portfolio-modal-img-wrap">
+        <div class="portfolio-modal-img" id="modalImg"></div>
+      </div>
+      <div class="portfolio-modal-info">
+        <span class="portfolio-modal-cat" id="modalCat"></span>
+        <h3 class="portfolio-modal-title" id="modalTitle"></h3>
+        <p class="portfolio-modal-desc" id="modalDesc"></p>
+        <a href="#contacto" class="btn-primary" onclick="cerrarModal()">Proyecto similar →</a>
       </div>
     </div>
+  </div>
 
+  <!-- WHATSAPP FAB -->
+  <a href="https://wa.me/34677549161?text=Hola%20Jesús%2C%20me%20interesa%20tu%20trabajo.%20¿Podemos%20hablar%3F"
+     class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+    <span class="whatsapp-tooltip">¿Hablamos?</span>
+  </a>
+
+  <!-- BANNER COOKIES -->
+  <div class="cookies-banner" id="cookiesBanner" role="dialog" aria-label="Aviso de cookies" hidden>
+    <div class="cookies-inner">
+      <div class="cookies-text">
+        <span class="cookies-label">Cookies</span>
+        <p>Usamos cookies propias para analítica básica. No vendemos tus datos. <a href="politica-cookies.html">Más info</a></p>
+      </div>
+      <div class="cookies-actions">
+        <button class="cookies-btn cookies-btn--reject" onclick="rechazarCookies()">Solo necesarias</button>
+        <button class="cookies-btn cookies-btn--accept" onclick="aceptarCookies()">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
   <script src="main.js"></script>
 </body>
