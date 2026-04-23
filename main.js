@@ -147,19 +147,43 @@ function initContadores() {
 // 6. GALERÍA — CARGAR data-bg
 // ================================================================
 function initGaleria() {
+  // Cargar imágenes de fondo
   document.querySelectorAll('.gallery-item[data-bg]').forEach((item) => {
     const bg   = item.getAttribute('data-bg');
     const fond = item.querySelector('.gallery-item-bg');
-    if (fond && bg && bg.trim() !== '') {
-      fond.style.backgroundImage = `url('${bg}')`;
+    if (fond && bg) fond.style.backgroundImage = `url('${bg}')`;
+
+    // Badge categoría siempre visible
+    const cat = item.querySelector('.gallery-item-cat');
+    if (cat && !item.querySelector('.gal-badge')) {
+      const badge = document.createElement('span');
+      badge.className = 'gal-badge';
+      badge.textContent = cat.textContent;
+      item.appendChild(badge);
     }
   });
+
+  // Filtros
+  const filterBtns = document.querySelectorAll('.gallery-filter');
+  const items       = document.querySelectorAll('.gallery-editorial .gallery-item');
+  if (!filterBtns.length) return;
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.getAttribute('data-filter');
+
+      items.forEach((item) => {
+        const itemFilter = item.getAttribute('data-filter') || '';
+        const match = filter === 'todos' || itemFilter === filter;
+        item.style.opacity        = match ? '1' : '0';
+        item.style.pointerEvents  = match ? '' : 'none';
+        item.style.transition     = 'opacity .35s ease';
+      });
+    });
+  });
 }
-
-
-// ================================================================
-// 7. FAQ ACCORDION (solo uno abierto a la vez)
-// ================================================================
 function initFaq() {
   const items = document.querySelectorAll('.faq-item');
   items.forEach((item) => {
@@ -438,4 +462,68 @@ function main() {
   initCookies();
 }
 
-main();
+main()// ================================================================
+// 6. GALERÍA — cargar data-bg + filtros
+// ================================================================
+function initGaleria() {
+  // Cargar imágenes de fondo
+  document.querySelectorAll('.gallery-item[data-bg]').forEach((item) => {
+    const bg   = item.getAttribute('data-bg');
+    const fond = item.querySelector('.gallery-item-bg');
+    if (fond && bg && bg.trim() !== '') {
+      fond.style.backgroundImage = `url('${bg}')`;
+    }
+    // Añadir badge de categoría visible
+    const cat = item.querySelector('.gallery-item-cat');
+    if (cat && !item.querySelector('.gal-badge')) {
+      const badge = document.createElement('span');
+      badge.className = 'gal-badge';
+      badge.textContent = cat.textContent;
+      item.appendChild(badge);
+    }
+  });
+
+  // Filtros
+  const filterBtns = document.querySelectorAll('.gallery-filter');
+  const items       = document.querySelectorAll('.gallery-editorial .gallery-item');
+  if (!filterBtns.length) return;
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.getAttribute('data-filter');
+
+      items.forEach((item) => {
+        const itemFilter = item.getAttribute('data-filter') || '';
+        if (filter === 'todos' || itemFilter === filter) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      // Reajustar grid para que no queden huecos visuales
+      const grid = document.getElementById('galleryGrid');
+      if (grid) {
+        const visible = [...items].filter(i => !i.classList.contains('hidden'));
+        // Reset positions
+        items.forEach(i => {
+          i.style.gridColumn = '';
+          i.style.gridRow = '';
+        });
+        if (filter !== 'todos') {
+          grid.style.gridTemplateColumns = 'repeat(3, 1fr)';
+          grid.style.gridTemplateRows   = 'auto';
+          visible.forEach(i => {
+            i.style.height = '300px';
+          });
+        } else {
+          grid.style.gridTemplateColumns = '';
+          grid.style.gridTemplateRows   = '';
+          items.forEach(i => { i.style.height = ''; });
+        }
+      }
+    });
+  });
+};

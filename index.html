@@ -355,7 +355,7 @@
     </div>
   </section>
 
-  <!-- GALERÍA / PORTFOLIO — grid uniforme, todas las celdas igual -->
+    <!-- GALERÍA / PORTFOLIO — editorial redesign -->
   <section id="galeria" aria-labelledby="galeria-titulo">
     <div class="container">
       <div class="section-header reveal">
@@ -363,100 +363,104 @@
         <h2 class="section-title" id="galeria-titulo">Trabajo<br><em>selecto</em></h2>
         <p class="section-desc">Haz clic en cualquier proyecto para conocer el reto y la solución.</p>
       </div>
+      <div class="gallery-filters reveal" id="galleryFilters">
+        <button class="gallery-filter active" data-filter="todos">Todos</button>
+        <button class="gallery-filter" data-filter="branding">Branding</button>
+        <button class="gallery-filter" data-filter="redes">Redes Sociales</button>
+        <button class="gallery-filter" data-filter="print">Print &amp; Eventos</button>
+        <button class="gallery-filter" data-filter="foto">Fotografía</button>
+      </div>
     </div>
 
-    <div class="gallery-grid">
+    <div class="gallery-editorial" id="galleryGrid">
 
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1000&auto=format&fit=crop"
+      <article class="gallery-item gal-hero" onclick="abrirModal(this)"
+        data-filter="branding"
+        data-bg="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1400&auto=format&fit=crop"
         data-desc="Rebranding completo para una marca de moda local. El reto era modernizar su identidad sin perder la cercanía con su clientela. Resultado: +40% de reconocimiento de marca en 3 meses.">
         <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">01</div>
+        <div class="gal-accent-line"></div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Imagen de Marca</span>
           <h3 class="gallery-item-title">Proyecto 01</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1634942537034-2531766767d1?q=80&w=800&auto=format&fit=crop"
+      <article class="gallery-item gal-top-right" onclick="abrirModal(this)"
+        data-filter="branding"
+        data-bg="https://images.unsplash.com/photo-1634942537034-2531766767d1?q=80&w=900&auto=format&fit=crop"
         data-desc="Identidad visual desde cero para una consultoría. Necesitaban transmitir confianza y modernidad a partes iguales. Sistema de marca completo en 12 días.">
         <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">02</div>
+        <div class="gal-accent-line"></div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Branding</span>
           <h3 class="gallery-item-title">Proyecto 02</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop"
+      <article class="gallery-item gal-mid-right" onclick="abrirModal(this)"
+        data-filter="redes"
+        data-bg="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=900&auto=format&fit=crop"
         data-desc="Pack de contenido para redes sociales con estrategia mensual. Feed coherente, plantillas editables y calendario editorial incluido. Crecimiento orgánico del 60% en 2 meses.">
         <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">03</div>
+        <div class="gal-accent-line"></div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Redes Sociales</span>
           <h3 class="gallery-item-title">Proyecto 03</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=800&auto=format&fit=crop"
-        data-desc="Diseño y maquetación de materiales corporativos. Arquitectura visual clara orientada a conversión. Piezas listas para impresión y digital.">
-        <div class="gallery-item-bg"></div>
-        <div class="gallery-item-overlay">
-          <span class="gallery-item-cat">Diseño Corporativo</span>
-          <h3 class="gallery-item-title">Proyecto 04</h3>
-        </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
-      </article>
-
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000&auto=format&fit=crop"
+      <article class="gallery-item gal-bot-a" onclick="abrirModal(this)"
+        data-filter="print"
+        data-bg="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=900&auto=format&fit=crop"
         data-desc="Estrategia visual para lanzamiento de producto. Desde el naming visual hasta los assets de campaña en redes, packaging y punto de venta.">
         <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">04</div>
+        <div class="gal-accent-line"></div>
         <div class="gallery-item-overlay">
-          <span class="gallery-item-cat">Estrategia Visual</span>
+          <span class="gallery-item-cat">Print &amp; Cartelería</span>
+          <h3 class="gallery-item-title">Proyecto 04</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="gallery-item gal-bot-b" onclick="abrirModal(this)"
+        data-filter="print"
+        data-bg="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=900&auto=format&fit=crop"
+        data-desc="Imagen gráfica completa para boda: invitaciones, menú, seating chart y señalética. Estilo elegante con detalles tipográficos únicos para cada pareja.">
+        <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">05</div>
+        <div class="gal-accent-line"></div>
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-cat">Eventos &amp; Bodas</span>
           <h3 class="gallery-item-title">Proyecto 05</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1534670007418-fbb7f6cf32c3?q=80&w=800&auto=format&fit=crop"
-        data-desc="Serie de carteles para festival cultural. Diseño tipográfico puro, impresión offset 2 tintas. Premio local de diseño gráfico 2023.">
-        <div class="gallery-item-bg"></div>
-        <div class="gallery-item-overlay">
-          <span class="gallery-item-cat">Cartelería</span>
-          <h3 class="gallery-item-title">Proyecto 06</h3>
-        </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
-      </article>
-
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=800&auto=format&fit=crop"
-        data-desc="Imagen gráfica completa para boda: invitaciones, menú, seating chart y señalética. Estilo elegant con detalles tipográficos únicos.">
-        <div class="gallery-item-bg"></div>
-        <div class="gallery-item-overlay">
-          <span class="gallery-item-cat">Eventos</span>
-          <h3 class="gallery-item-title">Proyecto 07</h3>
-        </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
-      </article>
-
-      <article class="gallery-item" onclick="abrirModal(this)"
-        data-bg="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop"
+      <article class="gallery-item gal-bot-c" onclick="abrirModal(this)"
+        data-filter="foto"
+        data-bg="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=900&auto=format&fit=crop"
         data-desc="Sesión de fotografía de producto y postproducción completa para catálogo e-commerce. Las imágenes generaron un aumento del 35% en conversiones.">
         <div class="gallery-item-bg"></div>
+        <div class="gal-num" aria-hidden="true">06</div>
+        <div class="gal-accent-line"></div>
         <div class="gallery-item-overlay">
           <span class="gallery-item-cat">Fotografía</span>
-          <h3 class="gallery-item-title">Proyecto 08</h3>
+          <h3 class="gallery-item-title">Proyecto 06</h3>
+          <span class="gal-cta">Ver proyecto <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
-        <div class="gallery-item-click" aria-hidden="true">Ver proyecto</div>
       </article>
 
     </div>
   </section>
+
 
   <!-- TESTIMONIOS -->
   <section id="testimonios" aria-labelledby="testimonios-titulo">
